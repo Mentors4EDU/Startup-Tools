@@ -260,6 +260,7 @@ A list of free startup deals, trials and tools
 [Submit.co](https://submit.co/): List of places to get coverage for your startup  
 [Rebrandly](https://www.rebrandly.com/): Custom branded URL shortener for your links  
 [MailChimp](https://mailchimp.com/): Create email subscriptions and newsletters  
+[Poptin](https://www.poptin.com/): Build website signup forms and popups, then send email campaigns and automate follow-up. Free plan available.  
 [Good Copy](https://www.goodemailcopy.com/): Get inspired by different email copies by brands  
 [Strikingly](https://www.strikingly.com/): Easy, drag and drop website generator tool  
 [Help Scout](https://www.f6s.com/deals/563/3-months-free-trial): Premium help desk software for businesses  
