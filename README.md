@@ -207,6 +207,7 @@ A list of free startup deals, trials and tools
 [Neos Chronos](https://neoschronos.com/download/lean-canvas/docx/): Lean startup canvas template in Word  
 [F6S Pipeline CRM](https://www.f6s.com/online/pipeline-crm): Dealflow CRM for startups and VC firms  
 [StartupResources](https://startupresources.io/): Weekly curated email and list of startup tools  
+[StackOnSale](https://stackonsale.com/): Free-to-access SaaS pricing comparisons and public software offers for small teams.  
 [Genaya Free Tools](https://www.genaya.com/tools): Free invoice, estimate, and pricing calculator tools.  
 [DDScore Sample Report](https://www.ddscore.ai/example-report/): Free due diligence example with source documents and questions.  
 
