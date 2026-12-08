@@ -208,6 +208,7 @@ A list of free startup deals, trials and tools
 [F6S Pipeline CRM](https://www.f6s.com/online/pipeline-crm): Dealflow CRM for startups and VC firms  
 [StartupResources](https://startupresources.io/): Weekly curated email and list of startup tools  
 [Genaya Free Tools](https://www.genaya.com/tools): Free invoice, estimate, and pricing calculator tools.  
+[DeedArc Bridging Finance Calculator](https://deedarc.com/quote/): Free calculator for UK limited companies to estimate bridging loan costs, net proceeds, and repayment on investment or commercial property.  
 [DDScore Sample Report](https://www.ddscore.ai/example-report/): Free due diligence example with source documents and questions.  
 
 ### 📢 Marketing:  
