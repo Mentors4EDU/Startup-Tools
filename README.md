@@ -314,6 +314,7 @@ A list of free startup deals, trials and tools
 [Github](https://github.com): Host and share your repositories online w/ git  
 [GitLab](https://about.gitlab.com/): Premium place to share your git repos w/ pipelines  
 [Alpaca](https://alpaca.markets/): A stock brokerage powered by a commission-free API  
+[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp): MIT-licensed hosted MCP servers and OpenAPI 3.0.3 for virtual Visa/Mastercard cards, 150+ country eSIMs, and 20,000+ gift cards  
 [UiPath](https://www.f6s.com/deals/6049/free-automation-software): The ultimate software for macro and process automation  
 [Bubble](https://bubble.io/): Easily build simple apps without any code  
 [Kaggle](https://www.kaggle.com/): Dataset and public notebooks repository directory  
