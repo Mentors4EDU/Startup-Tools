@@ -272,6 +272,7 @@ A list of free startup deals, trials and tools
 [Geckoboard](https://www.geckoboard.com/try-geckoboard/): Build custom dashboards from data sources  
 [Help Scout](https://www.f6s.com/deals/563/3-months-free-trial): Premium help desk software for businesses  
 [SitePatent](https://sitepatent.com/): Discover newly launched startups and tools.  
+[PodAnswer](https://podanswer.com): Turns podcast episodes into timestamped answer pages that credit and link the show.  
 [Strikingly](https://www.strikingly.com/): Easy, drag and drop website generator tool  
 [GetAppNiche](https://getappniche.com/): iOS app market intelligence for revenue estimates and ASO  
 [Groove Blog](https://www.groovehq.com/blog): Increase analytical performance w/ Groove  
