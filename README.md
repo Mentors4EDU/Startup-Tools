@@ -38,6 +38,7 @@ A list of free startup deals, trials and tools
 [LunaPic](https://www4.lunapic.com/editor/): A simple and free online photo editor  
 [KeyShot](https://www.keyshot.com/): 3D rendering and visualization software (trial)  
 [Behance](https://www.behance.net/): Showcase your project portfolios and designs  
+[Kite](https://kite.new): Free design canvas where your team and AI agents (Claude, Cursor, Codex) edit the same file over MCP  
 [BeFunky](https://www.befunky.com/create/photo-editor/): Easy and simplistic social media photo editor  
 [LogoHub](https://logohub.io/): Simple font-based Logo generation tool  
 [PowToon](https://www.powtoon.com/): Visual cloud-based animation tool and generator  
