@@ -77,6 +77,7 @@ A list of free startup deals, trials and tools
 [DaVinci Resolve 16](https://www.blackmagicdesign.com/products/davinciresolve/): Professional video effects editor w/ audio post  
 [Awesome Screenshot](http://www.awesomescreenshot.com/): Screensharing extension w/ video + screenshot  
 [APPLORE Screenshots](https://applore.app/app-store-screenshot-generator): Free App Store and Google Play screenshot maker  
+[AppScreen](https://appscreen.pro): Free App Store and Google Play screenshot maker that runs in the browser  
 [Spin3D Mesh Converter](https://www.amazon.com/Spin3D-Free-3D-File-Converter/dp/B01DEEYSZG/ref=sr_1_17?dchild=1&keywords=3d+modeling+software&qid=1587836858&sr=8-17): File converter for different formats of 3D files
 
 ### 🗔 Hosting:  
@@ -201,6 +202,7 @@ A list of free startup deals, trials and tools
 [InvoiceDog](https://invoicedog.com): Create, edit, save and send invoices  
 [Lean Canvas](https://leanstack.com/leancanvas): 1 Page business models, lean startup canvas  
 [Foundersuite](https://foundersuite.com/): Fundraising and venture capital CRM/Database  
+[DDScore Sample Report](https://www.ddscore.ai/example-report/): Free worked due diligence example with source documents and founder follow-up questions\
 [Neos Chronos](https://neoschronos.com/download/lean-canvas/docx/): Lean startup canvas template in Word  
 [StartupResources](https://startupresources.io/): Weekly curated email and list of startup tools  
 [F6S Pipeline CRM](https://www.f6s.com/online/pipeline-crm): Dealflow CRM for startups and VC firms
@@ -273,6 +275,7 @@ A list of free startup deals, trials and tools
 [ProductHunt](https://producthunt.com): Garnish early users for your product launch  
 [Hacker News](https://news.ycombinator.com/): Submit your startup to garnish attention early  
 [GetAppNiche](https://getappniche.com/): iOS app market intelligence for revenue estimates and ASO  
+[App Store Localizer](https://asolocalization.com/): Localize App Store screenshots and metadata from any public listing URL  
 [Startup Bros](https://startupbros.com/free-stuff/): Free tutorials and different startup freebies  
 [Followerwonk](https://followerwonk.com/): Technically like a CRM for your Twitter followers  
 [Lucky Orange](https://www.f6s.com/deals/6268/1-month-free-on-lucky-orange): Test heatmapping and conversions w/ Lucky Orange  
@@ -283,6 +286,7 @@ A list of free startup deals, trials and tools
 [Microsoft Teams](https://products.office.com/en-us/microsoft-teams/group-chat-software): Company group chat software from Microsoft  
 [Power CM Partners](https://partners.powercm-software.com/): Free software partner and creator network w/ tracked campaigns
 [RadarMakers](https://radarmakers.com): Free launch platform for indie makers to list and rank products  
+[SnapDataHub](https://snapdatahub.com/): Snapchat public creator analytics and a free Spotlight earnings calculator  
 
 ### 💻 Development:  
 [D3](https://d3js.org/): A JavaScript library for data-driven documents  
@@ -292,6 +296,7 @@ A list of free startup deals, trials and tools
 [DEV](https://dev.to/): A blogging platform exclusively for developers  
 [PM2](https://pm2.io/): Process manager and monitoring dashboard on NPM  
 [YYLO](https://yylo.dev): Command-line orchestrator for coding agents  
+[Datacircle](https://datacircle.dev): Free open API that ranks the best GTM APIs  
 [Twpy](https://pypi.org/project/twpy/): Interact with Twitter's API/Twitter scraper  
 [PyGui](https://www.cosc.canterbury.ac.nz/greg.ewing/python_gui/): A cross platform GUI API built untop of Python 3  
 [OAuth](https://oauth.net/): Open protocol related to web app authentication  
