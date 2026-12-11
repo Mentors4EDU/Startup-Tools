@@ -215,6 +215,7 @@ A list of free startup deals, trials and tools
 [Moz](https://moz.com/free-seo-tools): Different SEO tools and link explorers  
 [VWO](https://vwo.com/pricing/): Experiment w/ conversions and A/B testing  
 [AYTM](https://aytm.com/): Make online market research surveys  
+[Orkas](https://orkas.ai/use/content-writing/?source=gh_startuptools): Free, open-source desktop workspace for turning product notes into launch copy and campaign drafts. Model usage may cost extra.  
 [Elma](https://elma.sh/): Email API, SMTP relay and newsletters, free for 1,000 emails a month  
 [K.im](https://k.im/): Content monetization system for digital content  
 [Sumo](https://sumo.com/): A free email capturing tool for marketers  
