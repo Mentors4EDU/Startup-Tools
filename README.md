@@ -269,6 +269,7 @@ A list of free startup deals, trials and tools
 [Rebrandly](https://www.rebrandly.com/): Custom branded URL shortener for your links  
 [Submit.co](https://submit.co/): List of places to get coverage for your startup  
 [Boomberang](https://www.boomeranggmail.com/): Scheduled sending and reminders for Gmail  
+[CodeTrendy](https://codetrendy.com/): Directory where builders list and discover new startups and dev tools  
 [Geckoboard](https://www.geckoboard.com/try-geckoboard/): Build custom dashboards from data sources  
 [Help Scout](https://www.f6s.com/deals/563/3-months-free-trial): Premium help desk software for businesses  
 [SitePatent](https://sitepatent.com/): Discover newly launched startups and tools.  
