@@ -292,6 +292,7 @@ A list of free startup deals, trials and tools
 [Right Relevance](https://www.rightrelevance.com/search/influencers): Find influencers on any topic that is on Twitter  
 [Power CM Partners](https://partners.powercm-software.com/): Free software partner and creator network w/ tracked campaigns  
 [App Store Localizer](https://asolocalization.com/): Localize App Store screenshots and listing metadata.  
+[Email Validation LLC](https://email-validation.org/email-checker/): Free browser email checker, no account; up to 5 checks per network per UTC day  
 
 ### 💻 Development:  
 [D3](https://d3js.org/): A JavaScript library for data-driven documents  
