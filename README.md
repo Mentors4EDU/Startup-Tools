@@ -288,6 +288,7 @@ A list of free startup deals, trials and tools
 [RadarMakers](https://radarmakers.com): Free launch platform for indie makers to list and rank products  
 [Seth's Blog](https://seths.blog/): Marketing blog by internet entrepreneur Seth Godin  
 [SnapDataHub](https://snapdatahub.com/): Analyze Snapchat creators and estimate Spotlight earnings.  
+[TKMetrics](https://tkmetrics.com/): Look up any TikTok creator's stats and estimate Creator Rewards earnings.  
 [Followerwonk](https://followerwonk.com/): Technically like a CRM for your Twitter followers  
 [Lucky Orange](https://www.f6s.com/deals/6268/1-month-free-on-lucky-orange): Test heatmapping and conversions w/ Lucky Orange  
 [Startup Bros](https://startupbros.com/free-stuff/): Free tutorials and different startup freebies  
