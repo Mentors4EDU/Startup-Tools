@@ -292,6 +292,7 @@ A list of free startup deals, trials and tools
 [Right Relevance](https://www.rightrelevance.com/search/influencers): Find influencers on any topic that is on Twitter  
 [Power CM Partners](https://partners.powercm-software.com/): Free software partner and creator network w/ tracked campaigns  
 [App Store Localizer](https://asolocalization.com/): Localize App Store screenshots and listing metadata.  
+[igtrackr Engagement Rate Calculator](https://igtrackr.com/tools/engagement-calculator): Calculate the engagement rate of any public Instagram account from its recent posts  
 
 ### 💻 Development:  
 [D3](https://d3js.org/): A JavaScript library for data-driven documents  
