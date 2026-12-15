@@ -303,6 +303,7 @@ A list of free startup deals, trials and tools
 [Email Validation LLC](https://email-validation.org/email-checker/): Free browser email checker, no account; up to 5 checks per network per UTC day  
 
 ### 💻 Development:  
+[AutoCat](https://autocatsol.com/): Free Solana AI terminal with 176 browser tools, token scans and guides, no sign-up and no wallet.  
 [D3](https://d3js.org/): A JavaScript library for data-driven documents  
 [Bit](https://bit.dev/): A cloud directory for shared web components  
 [DEV](https://dev.to/): A blogging platform exclusively for developers  
