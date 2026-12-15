@@ -282,6 +282,7 @@ A list of free startup deals, trials and tools
 [igtrackr Engagement Rate Calculator](https://igtrackr.com/tools/engagement-calculator): Calculate public Instagram accounts' engagement rates.  
 
 ### 💻 Development:  
+[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): Free zero-auth Medical REST API (OpenAPI 3.1), Remote MCP server (`https://healthvietnam.com/mcp`), 5 `SKILL.md` skills, and 16 browser-private clinical calculators across 15 languages.  
 [D3](https://d3js.org/): A JavaScript library for data-driven documents  
 [Bit](https://bit.dev/): A cloud directory for shared web components  
 [DEV](https://dev.to/): A blogging platform exclusively for developers  
