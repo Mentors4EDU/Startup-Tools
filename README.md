@@ -210,6 +210,7 @@ A list of free startup deals, trials and tools
 [StartupResources](https://startupresources.io/): Weekly curated email and list of startup tools  
 [StackOnSale](https://stackonsale.com/): Free-to-access SaaS pricing comparisons and public software offers for small teams.  
 [Genaya Free Tools](https://www.genaya.com/tools): Free invoice, estimate, and pricing calculator tools.  
+[DeedArc Bridging Finance Calculator](https://deedarc.com/quote/): Free calculator for UK limited companies to estimate bridging loan costs, net proceeds, and repayment on investment or commercial property.  
 [DDScore Sample Report](https://www.ddscore.ai/example-report/): Free due diligence example with source documents and questions.  
 
 ### 📢 Marketing:  
