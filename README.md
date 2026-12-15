@@ -172,6 +172,7 @@ A list of free startup deals, trials and tools
 
 ### 💼 Business:
 [a5](http://a5.gg/): Productive notes tool on your browser  
+[Creditable Startup Credit Checker](https://creditable.vc/startup-credit-checker): Compare startup credit requirements and download a checklist before applying to a provider.
 [Due](https://due.com/): Payments processing and invoicing application  
 [Gust](https://gust.com/): Simple startup networking directory  
 [Join](https://www.join.me/): Online meetings and conferencing tool  
@@ -200,6 +201,7 @@ A list of free startup deals, trials and tools
 [Canvanizer](https://canvanizer.com/new/lean-canvas): Lean startup business model canvas  
 [IdeaHunter](https://ideahunter.today): AI research for demand-backed app and micro-SaaS ideas  
 [Invoice.to](https://invoice.to/): Send company and freelance invoices  
+[Novastart](https://novastart.com/pricing/): Infinite canvas workspace for apps, with a limited free personal plan  
 [InvoiceDog](https://invoicedog.com): Create, edit, save and send invoices  
 [Wunderlist](https://www.wunderlist.com/): Task management application on the cloud  
 [Lean Canvas](https://leanstack.com/leancanvas): 1 Page business models, lean startup canvas  
@@ -207,7 +209,9 @@ A list of free startup deals, trials and tools
 [Neos Chronos](https://neoschronos.com/download/lean-canvas/docx/): Lean startup canvas template in Word  
 [F6S Pipeline CRM](https://www.f6s.com/online/pipeline-crm): Dealflow CRM for startups and VC firms  
 [StartupResources](https://startupresources.io/): Weekly curated email and list of startup tools  
+[StackOnSale](https://stackonsale.com/): Free-to-access SaaS pricing comparisons and public software offers for small teams.  
 [Genaya Free Tools](https://www.genaya.com/tools): Free invoice, estimate, and pricing calculator tools.  
+[DeedArc Bridging Finance Calculator](https://deedarc.com/quote/): Free calculator for UK limited companies to estimate bridging loan costs, net proceeds, and repayment on investment or commercial property.  
 [DDScore Sample Report](https://www.ddscore.ai/example-report/): Free due diligence example with source documents and questions.  
 
 ### 📢 Marketing:  
@@ -215,6 +219,7 @@ A list of free startup deals, trials and tools
 [Moz](https://moz.com/free-seo-tools): Different SEO tools and link explorers  
 [VWO](https://vwo.com/pricing/): Experiment w/ conversions and A/B testing  
 [AYTM](https://aytm.com/): Make online market research surveys  
+[Orkas](https://orkas.ai/use/content-writing/?source=gh_startuptools): Free, open-source desktop workspace for turning product notes into launch copy and campaign drafts. Model usage may cost extra.  
 [Elma](https://elma.sh/): Email API, SMTP relay and newsletters, free for 1,000 emails a month  
 [K.im](https://k.im/): Content monetization system for digital content  
 [Sumo](https://sumo.com/): A free email capturing tool for marketers  
@@ -269,9 +274,11 @@ A list of free startup deals, trials and tools
 [Rebrandly](https://www.rebrandly.com/): Custom branded URL shortener for your links  
 [Submit.co](https://submit.co/): List of places to get coverage for your startup  
 [Boomberang](https://www.boomeranggmail.com/): Scheduled sending and reminders for Gmail  
+[CodeTrendy](https://codetrendy.com/): Directory where builders list and discover new startups and dev tools  
 [Geckoboard](https://www.geckoboard.com/try-geckoboard/): Build custom dashboards from data sources  
 [Help Scout](https://www.f6s.com/deals/563/3-months-free-trial): Premium help desk software for businesses  
 [SitePatent](https://sitepatent.com/): Discover newly launched startups and tools.  
+[PodAnswer](https://podanswer.com): Turns podcast episodes into timestamped answer pages that credit and link the show.  
 [Strikingly](https://www.strikingly.com/): Easy, drag and drop website generator tool  
 [GetAppNiche](https://getappniche.com/): iOS app market intelligence for revenue estimates and ASO  
 [Groove Blog](https://www.groovehq.com/blog): Increase analytical performance w/ Groove  
@@ -282,6 +289,7 @@ A list of free startup deals, trials and tools
 [RadarMakers](https://radarmakers.com): Free launch platform for indie makers to list and rank products  
 [Seth's Blog](https://seths.blog/): Marketing blog by internet entrepreneur Seth Godin  
 [SnapDataHub](https://snapdatahub.com/): Analyze Snapchat creators and estimate Spotlight earnings.  
+[TKMetrics](https://tkmetrics.com/): Look up any TikTok creator's stats and estimate Creator Rewards earnings.  
 [Followerwonk](https://followerwonk.com/): Technically like a CRM for your Twitter followers  
 [Lucky Orange](https://www.f6s.com/deals/6268/1-month-free-on-lucky-orange): Test heatmapping and conversions w/ Lucky Orange  
 [Startup Bros](https://startupbros.com/free-stuff/): Free tutorials and different startup freebies  
@@ -293,8 +301,10 @@ A list of free startup deals, trials and tools
 [Power CM Partners](https://partners.powercm-software.com/): Free software partner and creator network w/ tracked campaigns  
 [App Store Localizer](https://asolocalization.com/): Localize App Store screenshots and listing metadata.  
 [igtrackr Engagement Rate Calculator](https://igtrackr.com/tools/engagement-calculator): Calculate the engagement rate of any public Instagram account from its recent posts  
+[Email Validation LLC](https://email-validation.org/email-checker/): Free browser email checker, no account; up to 5 checks per network per UTC day  
 
 ### 💻 Development:  
+[AutoCat](https://autocatsol.com/): Free Solana AI terminal with 176 browser tools, token scans and guides, no sign-up and no wallet.  
 [D3](https://d3js.org/): A JavaScript library for data-driven documents  
 [Bit](https://bit.dev/): A cloud directory for shared web components  
 [DEV](https://dev.to/): A blogging platform exclusively for developers  
