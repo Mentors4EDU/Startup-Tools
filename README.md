@@ -294,6 +294,7 @@ A list of free startup deals, trials and tools
 [App Store Localizer](https://asolocalization.com/): Localize App Store screenshots and listing metadata.  
 
 ### 💻 Development:  
+[AutoCat](https://autocatsol.com/): Free Solana AI terminal with 176 browser tools, token scans and guides, no sign-up and no wallet.  
 [D3](https://d3js.org/): A JavaScript library for data-driven documents  
 [Bit](https://bit.dev/): A cloud directory for shared web components  
 [DEV](https://dev.to/): A blogging platform exclusively for developers  
@@ -385,8 +386,7 @@ A list of free startup deals, trials and tools
 [Google for Startups](https://startup.google.com/): Get startup support and mentorship from Google  
 [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp): Hosted MCP servers and APIs for cards, eSIMs, and gift cards.  
 [Bemobi Publisher Portal](https://publishers.apps.bemobi.com/): Publish your mobile apps on Bemobi/Opera Mobile  
-[Markdown Quick Reference](https://wordpress.com/support/markdown-quick-reference/): A quick reference guide on Markdown from WordPress  
-[AutoCat](https://autocatsol.com/): Free Solana AI terminal with 176 browser tools, token scans and guides, no sign-up and no wallet.
+[Markdown Quick Reference](https://wordpress.com/support/markdown-quick-reference/): A quick reference guide on Markdown from WordPress
 
 ### 🎤 Speaking Events:
 [GDC](https://www.gdconf.com/call-for-submissions): Speak at one of the largest game dev conferences  
