@@ -19,7 +19,6 @@ A list of free startup deals, trials and tools
 [DBF](http://dbfreebies.co/): Freebies from Dribbble and Behance  
 [GIMP](https://www.gimp.org/): Open source and free graphics editor  
 [Kite](https://kite.new): Shared design canvas for teams and AI agents.  
-[Tiff](http://tiff.herokuapp.com/): Visual typeface comparing two fonts  
 [Adobe](https://www.adobe.com/downloads.html): Free  trials of premium Adobe products  
 [Canva](https://www.canva.com/): Simple, drag and drop online graphics design tool  
 [Pablo](https://pablo.buffer.com/): Design engaging social media graphics  
@@ -56,7 +55,6 @@ A list of free startup deals, trials and tools
 [StockSnap](https://stocksnap.io/): Copyright-restriction-free stock photo directory  
 [Tinkercad](https://www.tinkercad.com/): Drag/drop 3D modeling software for beginners  
 [Lightworks](https://www.lwks.com/): Professional video editing and creation tool  
-[Magdeleine](https://magdeleine.co/browse/): High quality stock photography directory  
 [Midjourney](https://www.midjourney.com/): Prompt-based Generative AI art generator  
 [OBS Studio](https://obsproject.com/): Free and open source recording/streaming software  
 [Power-user](https://www.f6s.com/deals/6301/premium-license-for-free): Powerpoint, Word & Excel analytic productivity tool  
@@ -69,7 +67,6 @@ A list of free startup deals, trials and tools
 [Google Fonts](https://fonts.google.com/): An OFL font browser and searcher by Google  
 [Google Sites](https://sites.google.com): Simple drag/drop website creator by Google  
 [Noun Project](https://thenounproject.com/): A free icon and stock photos directory  
-[ReelWorkshop](https://reelworkshop.com/): Browser video compilation maker, import/arrange/trim/preview  
 [Font Squirrel](https://www.fontsquirrel.com/): Directory of fonts and quality font identifier  
 [Jekyll Themes](http://jekyllthemes.org/):  Themes w/ jeykll that you can host on GitHub pages  
 [Logo Generator](https://www.squarespace.com/logo/): Simple and easy logo generator by Squarespace  
@@ -87,7 +84,6 @@ A list of free startup deals, trials and tools
 [Listmonk](https://listmonk.app/): A self-hosted newsletter application  
 [Rackspace](https://www.f6s.com/rackspacestartupprogramapplication/apply): Rackspace's cloud hosting startup program  
 [Sandscale](https://sandscale.dev/): Run coding-agent work in remote, high-performance environments.  
-[StackPath](https://www.stackpath.com/resources/propel-startup-program/): StackPath's edge delivery startup program  
 [Oracle for Startups](https://www.oracle.com/startup/): Oracle's program for startups including discounts  
 [OVH Digital LaunchPad](https://www.ovh.com/world/startup/): The OVH startup program for cloud hosting servers  
 [Cloudways Startup Program](https://www.cloudways.com/en/startup-program.php): Cloudways startup program for Cloudways services
@@ -106,7 +102,6 @@ A list of free startup deals, trials and tools
 [Joma Tech](https://www.youtube.com/playlist?list=PL0BAwa0pBqg7-SXpr9H_-89XI5i8SfJ7a): Joma's interview series w/ devs or tech entrepreneurs  
 [The Pitch](https://gimletmedia.com/shows/the-pitch): Listen to entrepreneurs actually pitch to investors  
 [Indie Hackers](https://www.indiehackers.com/podcast): Podcasts network by the Indie Hackers website  
-[Rocketship.fm](http://rocketship.fm/): Product management and growth related podcast  
 [Humbled Trader](https://humbledtrader.com/latest-videos): A series centered around somebody's daytrading journey  
 [Product People](https://www.productpeople.tv/): A podcast on the people behind great products  
 [Mentor Webinars](https://mentor.com/#section-3): Electric embedding, design and manufacturing webinars  
@@ -131,7 +126,7 @@ A list of free startup deals, trials and tools
 [OneHack](https://onehack.us/): Forums guided on a variety of topics  
 [Scrimba](https://scrimba.com/allcourses): Basic web development and CSS tutorials  
 [Udacity](https://www.udacity.com/course/how-to-build-a-startup--ep245): A Udacity free course on building a startup  
-[Academia](academia.edu): Share your research papers and preprints online  
+[Academia](https://academia.edu): Share your research papers and preprints online  
 [DataCamp](https://www.datacamp.com/users/sign_up?redirect=%2Fpricing): Learn to grow your data skills online  
 [Duolingo](https://www.duolingo.com/): Learn a language for free w/ gamified lessons  
 [EdPresso](https://www.educative.io/edpresso): Concise and short dev articles or tutorials  
@@ -145,34 +140,28 @@ A list of free startup deals, trials and tools
 [Slidenerd](https://www.youtube.com/slidenerd/videos): Coding tutorials and lessons on YouTube  
 [W3Schools](https://www.w3schools.com/): Basic programming exercises including HTML  
 [Codecademy](https://www.codecademy.com/): Gamified learn to code courses and tutorials  
-[Skillshare](https://www.skillshare.com/business): Find tutorials that are taught by real people  
 [Trevor Fox](https://trevorfox.com): Blog based off of data and analytics tools  
 [AsapSCIENCE](https://www.youtube.com/channel/UCC552Sd-3nyi_tk2BudLUzA): Quick entertaining science videos  
 [FutureLearn](https://www.futurelearn.com/courses): Curated collection of free online courses  
 [TeacherTube](https://www.teachertube.com/): Educational videos and content directory  
 [CreativeLive](https://www.creativelive.com/onair?via=site-header_0): Free live and on-air tutorial events  
-[Edge Academy](https://www.stackpath.com/edge-academy/): Different edge computing tutorials  
 [FreeCodeCamp](https://www.freecodecamp.org/): Free coding courses w/ certification option  
 [Khan Academy](https://www.khanacademy.org/computing/computer-programming): Learn programming via Khan Academy  
 [Learn Python](https://www.learnpython.org/): Interactive Python development tutorials series  
 [ResearchGate](https://www.researchgate.net/): Open research repository for your papers  
 [TheNewBoston](https://www.youtube.com/user/thenewboston/videos): Simple programming tutorials on YouTube  
-[Instructables](https://www.instructables.com/classes/): Free DIY and tutorial classes via Instructables  
 [Tutorialspoint](https://www.tutorialspoint.com/tutorialslibrary.htm): Technical courses and development tutorials  
 [Hillsdale Online](https://info.hillsdale.edu/online-learning-2020): Free online "courses" or MOOCs by Hillsdale  
 [Project Gutenberg](https://www.gutenberg.org/): Cataloged library of free eBooks  
 [Facebook Blueprint](https://www.facebook.com/business/learn?ref=ens_rdr): Online training for FB ads and marketing  
-[GitHub Learning Lab](https://lab.github.com/): Different mini learning labs on GitHub  
 [Google Digital Garage](https://learndigital.withgoogle.com/digitalgarage/course/digital-marketing): Digital marketing courses from Google  
 [Programming with Mosh](https://www.youtube.com/user/programmingwithmosh/videos): Quick beginner dev tutorials on YouTube  
 [Scientific Animations](https://www.scientificanimations.com/): Animations for different scientific concepts  
 [Open Source University](https://github.com/ossu): Open source paths to self education  
-[Peter Thiel Class Notes](https://blakemasters.com/post/24578683805/peter-thiels-cs183-startup-class-18-notes): Startup notes/essay for Peter Thiel  
 [GrandCircus Intro Workshops](https://www.grandcircus.co/free-coding-classes/): Intro coding classes and workshops
 
 ### 💼 Business:
 [a5](http://a5.gg/): Productive notes tool on your browser  
-[Creditable Startup Credit Checker](https://creditable.vc/startup-credit-checker): Compare startup credit requirements and download a checklist before applying to a provider.
 [Due](https://due.com/): Payments processing and invoicing application  
 [Gust](https://gust.com/): Simple startup networking directory  
 [Join](https://www.join.me/): Online meetings and conferencing tool  
@@ -180,7 +169,7 @@ A list of free startup deals, trials and tools
 [Miro](https://miro.com/templates/lean-canvas/): Canvas template for the Lean Startup Method  
 [Wave](https://www.waveapps.com/): Financial software for small businesses  
 [doany](https://doany.ai/): AI company builder that creates a business website  
-[nTask](ntaskmanager.com/): Task management for teams and individuals  
+[nTask](https://www.ntaskmanager.com/): Task management for teams and individuals  
 [Shake](https://web.shakelaw.com/): Create, sign, and send legal documents  
 [Skype](https://www.skype.com/en/): Chat and video communications tool  
 [Webex](https://www.webex.com/): Video conferencing tool (Previously Cisco Spark?)  
@@ -191,38 +180,30 @@ A list of free startup deals, trials and tools
 [ClickUp](https://clickup.com/): Color-coded todo board and management software  
 [Docracy](https://www.docracy.com/): Open legal documents repository/directory  
 [Dropbox](https://www.dropbox.com/?landing=dbv2): Online digital storage for documents  
-[Germ.io](https://germ.io/): Brainstorming and planning project boards  
 [HubSpot](https://www.hubspot.com/startups): Startup-friendly growth platform for marketing  
-[Javelin](https://www.javelin.com/beta): Lean startup development and management software  
 [Evernote](https://evernote.com/basic): Well designed and simple note taking tool  
 [Lifesize](https://www.lifesize.com/): Meeting room video conferencing system  
 [Invoicely](http://invoiceto.me/): Online invoicing system for small businesses  
 [Slimvoice](https://slimvoice.co/): Lightweight and simple invoicing app  
+[Novastart](https://novastart.com/pricing/): Infinite canvas workspace for apps, with a limited free personal plan  
 [Canvanizer](https://canvanizer.com/new/lean-canvas): Lean startup business model canvas  
 [IdeaHunter](https://ideahunter.today): AI research for demand-backed app and micro-SaaS ideas  
-[Invoice.to](https://invoice.to/): Send company and freelance invoices  
-[Novastart](https://novastart.com/pricing/): Infinite canvas workspace for apps, with a limited free personal plan  
-[InvoiceDog](https://invoicedog.com): Create, edit, save and send invoices  
-[Wunderlist](https://www.wunderlist.com/): Task management application on the cloud  
 [Lean Canvas](https://leanstack.com/leancanvas): 1 Page business models, lean startup canvas  
+[StackOnSale](https://stackonsale.com/): Compare SaaS prices and discover public software offers.  
 [Foundersuite](https://foundersuite.com/): Fundraising and venture capital CRM/Database  
 [Neos Chronos](https://neoschronos.com/download/lean-canvas/docx/): Lean startup canvas template in Word  
 [F6S Pipeline CRM](https://www.f6s.com/online/pipeline-crm): Dealflow CRM for startups and VC firms  
 [StartupResources](https://startupresources.io/): Weekly curated email and list of startup tools  
-[StackOnSale](https://stackonsale.com/): Free-to-access SaaS pricing comparisons and public software offers for small teams.  
 [Genaya Free Tools](https://www.genaya.com/tools): Free invoice, estimate, and pricing calculator tools.  
-[DeedArc Bridging Finance Calculator](https://deedarc.com/quote/): Free calculator for UK limited companies to estimate bridging loan costs, net proceeds, and repayment on investment or commercial property.  
 [DDScore Sample Report](https://www.ddscore.ai/example-report/): Free due diligence example with source documents and questions.  
+[Creditable Startup Credit Checker](https://creditable.vc/startup-credit-checker): Compare startup credit requirements and get an application checklist.  
+[DeedArc Bridging Finance Calculator](https://deedarc.com/quote/): Estimate UK bridging-loan costs, net proceeds, and repayments.  
 
 ### 📢 Marketing:  
 [Kit](https://kit.co): Create a kit "Share products" for creators  
 [Moz](https://moz.com/free-seo-tools): Different SEO tools and link explorers  
 [VWO](https://vwo.com/pricing/): Experiment w/ conversions and A/B testing  
 [AYTM](https://aytm.com/): Make online market research surveys  
-[Orkas](https://orkas.ai/use/content-writing/?source=gh_startuptools): Free, open-source desktop workspace for turning product notes into launch copy and campaign drafts. Model usage may cost extra.  
-[Elma](https://elma.sh/): Email API, SMTP relay and newsletters, free for 1,000 emails a month  
-[K.im](https://k.im/): Content monetization system for digital content  
-[Sumo](https://sumo.com/): A free email capturing tool for marketers  
 [Zest](https://zest.is/): Keyboard shortcut for cloudbased applications  
 [Asana](https://asana.com/): Manage teamwork, projects, and tasks online  
 [Bitly](https://bitly.com/): Simplistic URL shortener w/ analytics  
@@ -243,7 +224,6 @@ A list of free startup deals, trials and tools
 [Trello](https://trello.com/): Organized project and tasks boards  
 [Chartio](https://chartio.com/): An analytical tool on the cloud for exploring data  
 [Embedly](https://embed.ly/): Embedded generator for your shareable links  
-[GoViral](https://goviral.growthtools.com/): A tool that lets you build referral campaigns  
 [Gumroad](https://gumroad.com/): Boost sells w/ an economy for creators  
 [Moosend](https://moosend.com/blog/free-email-marketing-services/): List of 10 free email marketing services  
 [Portent](https://www.portent.com/tools/title-maker): Content idea generator for SEO titles  
@@ -259,7 +239,6 @@ A list of free startup deals, trials and tools
 [Parse.ly](https://www.parse.ly/): Simple and easy content analytics for your brand  
 [PeerTube](https://joinpeertube.org/): Free and open source video broadcasting  
 [PickSaaS](https://www.picksaas.com/pricing): Get software support for your projects  
-[Postsked](https://postsked.com/): Easy to use social media scheduling tool  
 [Re:Amaze](https://www.f6s.com/deals/6692/3-months-free): All in one platform for engaging with customers  
 [SellHack](https://www.f6s.com/deals/5247/100-free-sales-leads): Get 100 free potential leads for your business  
 [Statista](https://www.statista.com/): A portal of infographics for various stats  
@@ -273,23 +252,22 @@ A list of free startup deals, trials and tools
 [MailChimp](https://mailchimp.com/): Create email subscriptions and newsletters  
 [Rebrandly](https://www.rebrandly.com/): Custom branded URL shortener for your links  
 [Submit.co](https://submit.co/): List of places to get coverage for your startup  
+[PodAnswer](https://podanswer.com): Create timestamped podcast answer pages with episode links.  
+[TKMetrics](https://tkmetrics.com/): View TikTok creator stats and estimate Creator Rewards.  
 [Boomberang](https://www.boomeranggmail.com/): Scheduled sending and reminders for Gmail  
 [CodeTrendy](https://codetrendy.com/): Directory where builders list and discover new startups and dev tools  
 [Geckoboard](https://www.geckoboard.com/try-geckoboard/): Build custom dashboards from data sources  
 [Help Scout](https://www.f6s.com/deals/563/3-months-free-trial): Premium help desk software for businesses  
 [SitePatent](https://sitepatent.com/): Discover newly launched startups and tools.  
-[PodAnswer](https://podanswer.com): Turns podcast episodes into timestamped answer pages that credit and link the show.  
 [Strikingly](https://www.strikingly.com/): Easy, drag and drop website generator tool  
 [GetAppNiche](https://getappniche.com/): iOS app market intelligence for revenue estimates and ASO  
 [Groove Blog](https://www.groovehq.com/blog): Increase analytical performance w/ Groove  
 [Hacker News](https://news.ycombinator.com/): Submit your startup to garnish attention early  
-[Kissmetrics](https://get.kissmetricshq.com/km-schedule-demo/): Automation for customer engagement for brands  
 [ProductHunt](https://producthunt.com): Garnish early users for your product launch  
 [QuickSprout](https://www.quicksprout.com/blog/): Marketing, apps, and sales blog by Quick Sprout  
 [RadarMakers](https://radarmakers.com): Free launch platform for indie makers to list and rank products  
 [Seth's Blog](https://seths.blog/): Marketing blog by internet entrepreneur Seth Godin  
 [SnapDataHub](https://snapdatahub.com/): Analyze Snapchat creators and estimate Spotlight earnings.  
-[TKMetrics](https://tkmetrics.com/): Look up any TikTok creator's stats and estimate Creator Rewards earnings.  
 [Followerwonk](https://followerwonk.com/): Technically like a CRM for your Twitter followers  
 [Lucky Orange](https://www.f6s.com/deals/6268/1-month-free-on-lucky-orange): Test heatmapping and conversions w/ Lucky Orange  
 [Startup Bros](https://startupbros.com/free-stuff/): Free tutorials and different startup freebies  
@@ -300,11 +278,10 @@ A list of free startup deals, trials and tools
 [Right Relevance](https://www.rightrelevance.com/search/influencers): Find influencers on any topic that is on Twitter  
 [Power CM Partners](https://partners.powercm-software.com/): Free software partner and creator network w/ tracked campaigns  
 [App Store Localizer](https://asolocalization.com/): Localize App Store screenshots and listing metadata.  
-[igtrackr Engagement Rate Calculator](https://igtrackr.com/tools/engagement-calculator): Calculate the engagement rate of any public Instagram account from its recent posts  
-[Email Validation LLC](https://email-validation.org/email-checker/): Free browser email checker, no account; up to 5 checks per network per UTC day  
+[Email Validation LLC](https://email-validation.org/email-checker/): Check emails in-browser, free, without an account.  
+[igtrackr Engagement Rate Calculator](https://igtrackr.com/tools/engagement-calculator): Calculate public Instagram accounts' engagement rates.  
 
 ### 💻 Development:  
-[AutoCat](https://autocatsol.com/): Free Solana AI terminal with 176 browser tools, token scans and guides, no sign-up and no wallet.  
 [D3](https://d3js.org/): A JavaScript library for data-driven documents  
 [Bit](https://bit.dev/): A cloud directory for shared web components  
 [DEV](https://dev.to/): A blogging platform exclusively for developers  
@@ -320,7 +297,6 @@ A list of free startup deals, trials and tools
 [Alpaca](https://alpaca.markets/): A stock brokerage powered by a commission-free API  
 [Bubble](https://bubble.io/): Easily build simple apps without any code  
 [Codacy](https://www.codacy.com/pricing): Check code quality and automate code review  
-[Foldit](https://fold.it/portal/contest): Folding puzzles template contents directory  
 [Github](https://github.com): Host and share your repositories online w/ git  
 [GitLab](https://about.gitlab.com/): Premium place to share your git repos w/ pipelines  
 [GitPod](https://gitpod.io): A third party online IDE for interacting with git pipelines  
@@ -336,6 +312,7 @@ A list of free startup deals, trials and tools
 [RegEXr](https://regexr.com/): Test different RegEx expressions and patterns  
 [UiPath](https://www.f6s.com/deals/6049/free-automation-software): The ultimate software for macro and process automation  
 [YOURLS](https://yourls.org): Open source URL shortener w/ stats and JSONP support  
+[AutoCat](https://autocatsol.com/): Solana AI terminal for token scans and trading research.  
 [Ansible](https://www.redhat.com/en/technologies/management/ansible/try-it): Open source Unix-like automation and workflow platform  
 [Candela](https://candela.readthedocs.io/en/latest/): Data and web component visualization toolkit  
 [FBStart](https://developers.facebook.com/startups/): Marketing and growth support for startups on Facebook  
@@ -408,14 +385,11 @@ A list of free startup deals, trials and tools
 [Startup Week](https://startupweek.co/): A week-long series of events for local startups  
 [DeveloperWeek](https://www.developerweek.com/conference/call-for-speakers/): A conference and expo for developers and dev communities  
 [Techcrunch Disrupt](https://techcrunch.com/events/disrupt-sf-2020/): One of the most global popular startup events/pitch series  
-[LA Blockchain Summit](https://lablockchainsummit.com/speaker-application): A blockchain summit/conference hosted yearly in LA
 
 ### 🏢 Co-Working Spaces:
 [Awfis](https://www.f6s.com/deals/7915/2-day-free-pass): A two day free pass to an Awfis Location (India)  
 [AWSLoft](https://aws.amazon.com/start-ups/loft/): Series of complementary startup co-working spaces by Amazon  
-[Freehold](https://www.freeholdbrooklyn.com/): Hospitable places in Brooklyn for startup founders to meet  
 [Ace Hotel NY](https://www.acehotel.com/newyork/events-and-spaces/calendar/): The popular ACE hotel meetup space at New York  
 [CoworkingView](https://coworkingview.com): Free search and comparison of coworking spaces and private offices  
-[Wix Playground](https://www.wix.com/designers/events): Series of complementary startup co-working spaces by Wix  
 [Capital One Cafe](https://blog.usejournal.com/my-favorite-free-coworking-place-2b7922f219b7): A cafe with free WiFi in downtown Washington, D.C.  
 [Literally Libraries](https://www.forbes.com/sites/allbusiness/2018/05/01/free-coworking-space-helps-entrepreneurs/): Libraries make a quick place to meetup if needed
