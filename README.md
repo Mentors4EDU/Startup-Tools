@@ -200,6 +200,7 @@ A list of free startup deals, trials and tools
 [Canvanizer](https://canvanizer.com/new/lean-canvas): Lean startup business model canvas  
 [IdeaHunter](https://ideahunter.today): AI research for demand-backed app and micro-SaaS ideas  
 [Invoice.to](https://invoice.to/): Send company and freelance invoices  
+[Novastart](https://novastart.com/pricing/): Infinite canvas workspace for apps, with a limited free personal plan  
 [InvoiceDog](https://invoicedog.com): Create, edit, save and send invoices  
 [Wunderlist](https://www.wunderlist.com/): Task management application on the cloud  
 [Lean Canvas](https://leanstack.com/leancanvas): 1 Page business models, lean startup canvas  
