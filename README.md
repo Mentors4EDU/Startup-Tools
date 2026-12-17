@@ -76,7 +76,8 @@ A list of free startup deals, trials and tools
 [Awesome Screenshot](http://www.awesomescreenshot.com/): Screensharing extension w/ video + screenshot  
 [DaVinci Resolve 16](https://www.blackmagicdesign.com/products/davinciresolve/): Professional video effects editor w/ audio post  
 [APPLORE Screenshots](https://applore.app/app-store-screenshot-generator): Free App Store and Google Play screenshot maker  
-[Spin3D Mesh Converter](https://www.amazon.com/Spin3D-Free-3D-File-Converter/dp/B01DEEYSZG/ref=sr_1_17?dchild=1&keywords=3d+modeling+software&qid=1587836858&sr=8-17): File converter for different formats of 3D files
+[Spin3D Mesh Converter](https://www.amazon.com/Spin3D-Free-3D-File-Converter/dp/B01DEEYSZG/ref=sr_1_17?dchild=1&keywords=3d+modeling+software&qid=1587836858&sr=8-17): File converter for different formats of 3D files  
+[Magic Hour](https://magichour.ai/): Browser-based AI video, image, and audio creation and editing platform with a free tier and developer API  
 
 ### 🗔 Hosting:  
 [Heroku](https://signup.heroku.com/): An app hosting and deployment platform  
