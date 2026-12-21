@@ -276,6 +276,7 @@ A list of free startup deals, trials and tools
 [ActiveCampaign](https://www.activecampaign.com): Email marketing and customer automation tool  
 [Microsoft Teams](https://products.office.com/en-us/microsoft-teams/group-chat-software): Company group chat software from Microsoft  
 [Right Relevance](https://www.rightrelevance.com/search/influencers): Find influencers on any topic that is on Twitter  
+[B2B Influencers](https://b2binfluencer.marketing/): Find B2B newsletters and podcasts by topic and check past sponsor mentions for free.  
 [Power CM Partners](https://partners.powercm-software.com/): Free software partner and creator network w/ tracked campaigns  
 [App Store Localizer](https://asolocalization.com/): Localize App Store screenshots and listing metadata.  
 [Email Validation LLC](https://email-validation.org/email-checker/): Check emails in-browser, free, without an account.  
