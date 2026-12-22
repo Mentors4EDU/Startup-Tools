@@ -364,6 +364,7 @@ A list of free startup deals, trials and tools
 [Sourcetree](https://www.sourcetreeapp.com/): Easy to use and beautiful GUI for git source control  
 [StackShare](https://stackshare.io/stacks): Share your dev stacks, compare and find new tools  
 [Wix Corvid](https://www.wix.com/corvid): A full stack web development platform for Wix  
+[A7s Builder](https://github.com/A7s-AI/a7s-builder): MIT open-source AI SaaS starter for Cloudflare Workers, D1, R2, and payments  
 [Debian Docs](https://www.debian.org/doc/): Documentation and guide for the Debian Operating System  
 [JBoss Forge](https://forge.jboss.org/addons): Addons to the JForge development platform and toolbox  
 [ReadtheDocs](https://readthedocs.org/): Create technical docs sites for free w/ rst compatibility  
