@@ -85,6 +85,7 @@ A list of free startup deals, trials and tools
 [Listmonk](https://listmonk.app/): A self-hosted newsletter application  
 [Rackspace](https://www.f6s.com/rackspacestartupprogramapplication/apply): Rackspace's cloud hosting startup program  
 [Sandscale](https://sandscale.dev/): Run coding-agent work in remote, high-performance environments.  
+[PepeHost](https://pepehost.eu/en/): Minecraft server hosting with a 7-day free test server; code PEPEHOST10 adds 10% to every top-up  
 [Oracle for Startups](https://www.oracle.com/startup/): Oracle's program for startups including discounts  
 [OVH Digital LaunchPad](https://www.ovh.com/world/startup/): The OVH startup program for cloud hosting servers  
 [Cloudways Startup Program](https://www.cloudways.com/en/startup-program.php): Cloudways startup program for Cloudways services
