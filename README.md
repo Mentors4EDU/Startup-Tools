@@ -260,6 +260,7 @@ A list of free startup deals, trials and tools
 [Help Scout](https://www.f6s.com/deals/563/3-months-free-trial): Premium help desk software for businesses  
 [SitePatent](https://sitepatent.com/): Discover newly launched startups and tools.  
 [Strikingly](https://www.strikingly.com/): Easy, drag and drop website generator tool  
+[BulkPublish](https://www.bulkpublish.com): Schedule and publish posts across 15 social networks, with a free plan  
 [GetAppNiche](https://getappniche.com/): iOS app market intelligence for revenue estimates and ASO  
 [Groove Blog](https://www.groovehq.com/blog): Increase analytical performance w/ Groove  
 [Hacker News](https://news.ycombinator.com/): Submit your startup to garnish attention early  
