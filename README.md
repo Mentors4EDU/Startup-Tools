@@ -377,6 +377,7 @@ A list of free startup deals, trials and tools
 [Tableau Developers](https://www.tableau.com/developer): The developer program for Tableau, a data visualization tool  
 [Google for Startups](https://startup.google.com/): Get startup support and mentorship from Google  
 [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp): Hosted MCP servers and APIs for cards, eSIMs, and gift cards.  
+[IAP Screenshot Check](https://iapscreenshot.com/): Check image dimensions, format and transparency for in-app purchase review screenshots in App Store Connect  
 [Bemobi Publisher Portal](https://publishers.apps.bemobi.com/): Publish your mobile apps on Bemobi/Opera Mobile  
 [Markdown Quick Reference](https://wordpress.com/support/markdown-quick-reference/): A quick reference guide on Markdown from WordPress
 
