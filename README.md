@@ -281,6 +281,7 @@ A list of free startup deals, trials and tools
 [Power CM Partners](https://partners.powercm-software.com/): Free software partner and creator network w/ tracked campaigns  
 [App Store Localizer](https://asolocalization.com/): Localize App Store screenshots and listing metadata.  
 [Email Validation LLC](https://email-validation.org/email-checker/): Check emails in-browser, free, without an account.  
+[SpokesX Free Video Tools](https://www.spokesx.com/tools): Check 9:16 safe zones and time video scripts free in-browser.  
 [igtrackr Engagement Rate Calculator](https://igtrackr.com/tools/engagement-calculator): Calculate public Instagram accounts' engagement rates.  
 
 ### 💻 Development:  
