@@ -60,6 +60,7 @@ A list of free startup deals, trials and tools
 [Power-user](https://www.f6s.com/deals/6301/premium-license-for-free): Powerpoint, Word & Excel analytic productivity tool  
 [Press Kite](https://presskite.com/pricing): Create a press kit for your startup in minutes  
 [ThemeGrill](https://themegrill.com/blog/free-wordpress-themes/): List of 60+ premium looking WordPress Themes  
+[Magic Hour](https://magichour.ai/): Browser AI tools for creating and editing video, images, and audio  
 [Google Docs](https://docs.google.com): Document editor/word processor by Google  
 [MindMeister](https://www.mindmeister.com/mind-map-pricing): Online and premium mind map design tool  
 [WordCounter](https://wordcounter.net/): Simple online word, lines and paragraph counter  
@@ -77,7 +78,6 @@ A list of free startup deals, trials and tools
 [DaVinci Resolve 16](https://www.blackmagicdesign.com/products/davinciresolve/): Professional video effects editor w/ audio post  
 [APPLORE Screenshots](https://applore.app/app-store-screenshot-generator): Free App Store and Google Play screenshot maker  
 [Spin3D Mesh Converter](https://www.amazon.com/Spin3D-Free-3D-File-Converter/dp/B01DEEYSZG/ref=sr_1_17?dchild=1&keywords=3d+modeling+software&qid=1587836858&sr=8-17): File converter for different formats of 3D files  
-[Magic Hour](https://magichour.ai/): Browser-based AI video, image, and audio creation and editing platform with a free tier and developer API  
 
 ### 🗔 Hosting:  
 [Heroku](https://signup.heroku.com/): An app hosting and deployment platform  
@@ -197,9 +197,9 @@ A list of free startup deals, trials and tools
 [StartupResources](https://startupresources.io/): Weekly curated email and list of startup tools  
 [Genaya Free Tools](https://www.genaya.com/tools): Free invoice, estimate, and pricing calculator tools.  
 [DDScore Sample Report](https://www.ddscore.ai/example-report/): Free due diligence example with source documents and questions.  
+[Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/): 40 free US trade calculators for pricing, tax, profit, and invoices.  
 [Creditable Startup Credit Checker](https://creditable.vc/startup-credit-checker): Compare startup credit requirements and get an application checklist.  
 [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/): Estimate UK bridging-loan costs, net proceeds, and repayments.  
-[Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/): 40 free pricing, profit, tax and invoice calculators for US service trades, showing a floor price, quote and break-even for each job.  
 
 ### 📢 Marketing:  
 [Kit](https://kit.co): Create a kit "Share products" for creators  
@@ -275,12 +275,12 @@ A list of free startup deals, trials and tools
 [Lucky Orange](https://www.f6s.com/deals/6268/1-month-free-on-lucky-orange): Test heatmapping and conversions w/ Lucky Orange  
 [Startup Bros](https://startupbros.com/free-stuff/): Free tutorials and different startup freebies  
 [The Name App](https://thenameapp.com/): Find domain and social media names all at once  
-[X Downloader](https://xdownloader.site/): Save public X/Twitter, Shorts, Reels & TikTok videos or MP3s in-browser  
+[X Downloader](https://xdownloader.site/): Save public X/Twitter, Shorts, Reels, or TikTok videos and MP3s.  
 [Carousel Hero](https://carouselhero.com/): Carousel generator for social media  
 [ActiveCampaign](https://www.activecampaign.com): Email marketing and customer automation tool  
 [Microsoft Teams](https://products.office.com/en-us/microsoft-teams/group-chat-software): Company group chat software from Microsoft  
 [Right Relevance](https://www.rightrelevance.com/search/influencers): Find influencers on any topic that is on Twitter  
-[B2B Influencers](https://b2binfluencer.marketing/): Find B2B newsletters and podcasts by topic and check past sponsor mentions for free.  
+[B2B Influencers](https://b2binfluencer.marketing/): Find B2B newsletters and podcasts; review topics and past sponsors.  
 [Power CM Partners](https://partners.powercm-software.com/): Free software partner and creator network w/ tracked campaigns  
 [App Store Localizer](https://asolocalization.com/): Localize App Store screenshots and listing metadata.  
 [Email Validation LLC](https://email-validation.org/email-checker/): Check emails in-browser, free, without an account.  
@@ -288,7 +288,6 @@ A list of free startup deals, trials and tools
 [igtrackr Engagement Rate Calculator](https://igtrackr.com/tools/engagement-calculator): Calculate public Instagram accounts' engagement rates.  
 
 ### 💻 Development:  
-[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): Free zero-auth Medical REST API (OpenAPI 3.1), Remote MCP server (`https://healthvietnam.com/mcp`), 5 `SKILL.md` skills, and 16 browser-private clinical calculators across 15 languages.  
 [D3](https://d3js.org/): A JavaScript library for data-driven documents  
 [Bit](https://bit.dev/): A cloud directory for shared web components  
 [DEV](https://dev.to/): A blogging platform exclusively for developers  
@@ -373,13 +372,14 @@ A list of free startup deals, trials and tools
 [Puppet Forge](https://forge.puppet.com/): Develop automated modules or plugins for your infrastructure  
 [Quiver Quant](https://www.quiverquant.com/): A cutting edge alternative data platform for trading  
 [Sublime Text](http://www.sublimetext.com/): Text editor and IDE w/ markup support and a clean UI  
+[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): Free medical API, Remote MCP, 5 agent skills, and 16 calculators.  
 [Bootstrap Zero](https://www.bootstrapzero.com/): Collection of hundreds of free and premium Bootstrap themes  
 [Stack Overflow](https://stackoverflow.com/): Ask for dev help through questions, get answers, help others  
 [Open Collective](https://opencollective.com/): A collective/community for garnishing project sponsors  
 [Tableau Developers](https://www.tableau.com/developer): The developer program for Tableau, a data visualization tool  
 [Google for Startups](https://startup.google.com/): Get startup support and mentorship from Google  
+[IAP Screenshot Check](https://iapscreenshot.com/): Check in-app purchase screenshot size, format, and transparency.  
 [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp): Hosted MCP servers and APIs for cards, eSIMs, and gift cards.  
-[IAP Screenshot Check](https://iapscreenshot.com/): Check image dimensions, format and transparency for in-app purchase review screenshots in App Store Connect  
 [Bemobi Publisher Portal](https://publishers.apps.bemobi.com/): Publish your mobile apps on Bemobi/Opera Mobile  
 [Markdown Quick Reference](https://wordpress.com/support/markdown-quick-reference/): A quick reference guide on Markdown from WordPress
 
