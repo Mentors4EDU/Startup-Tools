@@ -266,6 +266,7 @@ A list of free startup deals, trials and tools
 [GetAppNiche](https://getappniche.com/): iOS app market intelligence for revenue estimates and ASO  
 [Groove Blog](https://www.groovehq.com/blog): Increase analytical performance w/ Groove  
 [Hacker News](https://news.ycombinator.com/): Submit your startup to garnish attention early  
+[InstantSite](https://tryinstantsite.com/): Website draft from a name and town, paid to publish  
 [ProductHunt](https://producthunt.com): Garnish early users for your product launch  
 [QuickSprout](https://www.quicksprout.com/blog/): Marketing, apps, and sales blog by Quick Sprout  
 [RadarMakers](https://radarmakers.com): Free launch platform for indie makers to list and rank products  
