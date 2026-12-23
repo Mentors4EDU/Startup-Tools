@@ -249,6 +249,7 @@ A list of free startup deals, trials and tools
 [Zoho CRM](https://www.zoho.com/crm/): CRM centered around sales relationships  
 [Catappult](https://catappult.io/): Alternative app distribution for Android apps  
 [Good Copy](https://www.goodemailcopy.com/): Get inspired by different email copies by brands  
+[Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/): Search LinkedIn and Meta ads by brand or keyword for free.  
 [Helmpages](https://helmpages.com/): Small-business website built from a few answers  
 [Hootsuite](https://hootsuite.com/): Social media marketing and management tool  
 [MailChimp](https://mailchimp.com/): Create email subscriptions and newsletters  
