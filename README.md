@@ -213,6 +213,7 @@ A list of free startup deals, trials and tools
 [HeroX](https://www.herox.com/creation-wizard/template): Create a crowdsourced challenge for your business  
 [Slack](https://slack.com/): Messaging app for project teams and boards  
 [Vimeo](https://vimeo.com/): Premium video management tools for HQ videos  
+[Autotouch AI](https://www.autotouch.ai/): AI-first B2B sales engagement platform with Research Tables, 5-provider email/mobile enrichment, multichannel sequences, and a free 50-credit trial + interactive demo  
 [Aweber](https://www.f6s.com/deals/4640/60-day-free-trial-of-aweber): Simple email marketing and automation software  
 [BL.INK](https://www.bl.ink/): A URL shortener for enterprises, smart shortener  
 [Buffer](https://buffer.com/):Social media management and engagement tool  
