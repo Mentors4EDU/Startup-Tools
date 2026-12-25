@@ -200,6 +200,7 @@ A list of free startup deals, trials and tools
 [Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/): 40 free US trade calculators for pricing, tax, profit, and invoices.  
 [Creditable Startup Credit Checker](https://creditable.vc/startup-credit-checker): Compare startup credit requirements and get an application checklist.  
 [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/): Estimate UK bridging-loan costs, net proceeds, and repayments.  
+[PolicyMint](https://policymint.pages.dev/): Zero-upload browser generator for SaaS Privacy Policies (GDPR/CCPA), Terms of Service, Cookie Notices, AI Disclosures, and GDPR DPAs with clean HTML, Markdown, and PDF export.  
 
 ### 📢 Marketing:  
 [Kit](https://kit.co): Create a kit "Share products" for creators  
