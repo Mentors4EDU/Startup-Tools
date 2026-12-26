@@ -191,6 +191,7 @@ A list of free startup deals, trials and tools
 [IdeaHunter](https://ideahunter.today): AI research for demand-backed app and micro-SaaS ideas  
 [Lean Canvas](https://leanstack.com/leancanvas): 1 Page business models, lean startup canvas  
 [StackOnSale](https://stackonsale.com/): Compare SaaS prices and discover public software offers.  
+[Shuka Planet](https://shukaplanet.com/en/): Free AI subscription price comparison (ChatGPT Plus/Claude/Gemini/Grok) with public JSON API; operator-submitted, operator also sells subscriptions (own Plus ¥118/mo, labelled separately, no affiliate links)  
 [Foundersuite](https://foundersuite.com/): Fundraising and venture capital CRM/Database  
 [Neos Chronos](https://neoschronos.com/download/lean-canvas/docx/): Lean startup canvas template in Word  
 [F6S Pipeline CRM](https://www.f6s.com/online/pipeline-crm): Dealflow CRM for startups and VC firms  
