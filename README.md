@@ -160,6 +160,7 @@ A list of free startup deals, trials and tools
 [Scientific Animations](https://www.scientificanimations.com/): Animations for different scientific concepts  
 [Open Source University](https://github.com/ossu): Open source paths to self education  
 [GrandCircus Intro Workshops](https://www.grandcircus.co/free-coding-classes/): Intro coding classes and workshops
+[GradeCalculator.top](https://gradecalculator.top/gpa-calculator): Free browser-based suite of 26 grade, final exam, curve, and GPA calculators for students and instructors, with zero login or cookies.  
 
 ### 💼 Business:
 [a5](http://a5.gg/): Productive notes tool on your browser  
