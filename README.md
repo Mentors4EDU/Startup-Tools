@@ -199,7 +199,8 @@ A list of free startup deals, trials and tools
 [DDScore Sample Report](https://www.ddscore.ai/example-report/): Free due diligence example with source documents and questions.  
 [Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/): 40 free US trade calculators for pricing, tax, profit, and invoices.  
 [Creditable Startup Credit Checker](https://creditable.vc/startup-credit-checker): Compare startup credit requirements and get an application checklist.  
-[DeedArc Bridging Finance Calculator](https://deedarc.com/quote/): Estimate UK bridging-loan costs, net proceeds, and repayments.  
+[DeedArc Bridging Finance Calculator](https://deedarc.com/quote/): Estimate UK bridging-loan costs, net proceeds, and repayments.
+[True Cost Calculator (Is It Worth Buying)](https://isitworthbuying.org/tools/true-cost-calculator/): Free 3-year total cost of ownership and cost-per-use calculator comparing durable gear and subscriptions over time, no account required.  
 
 ### 📢 Marketing:  
 [Kit](https://kit.co): Create a kit "Share products" for creators  
