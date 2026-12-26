@@ -216,6 +216,7 @@ A list of free startup deals, trials and tools
 [Aweber](https://www.f6s.com/deals/4640/60-day-free-trial-of-aweber): Simple email marketing and automation software  
 [BL.INK](https://www.bl.ink/): A URL shortener for enterprises, smart shortener  
 [Buffer](https://buffer.com/):Social media management and engagement tool  
+[Sofia](https://www.sofia-post.com/en/pricing): Schedule up to four social posts per network each month on the free plan<br>
 [Feedly](https://feedly.com/i/welcome): Create a custom information feed and share insights  
 [Locals](https://locals.com/): Create "local" communities for yourself/projects  
 [Matomo](https://matomo.org/): Privacy preserving Google Analytics alternative  
