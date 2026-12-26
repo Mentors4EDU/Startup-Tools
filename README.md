@@ -286,6 +286,7 @@ A list of free startup deals, trials and tools
 [Email Validation LLC](https://email-validation.org/email-checker/): Check emails in-browser, free, without an account.  
 [SpokesX Free Video Tools](https://www.spokesx.com/tools): Check 9:16 safe zones and time video scripts free in-browser.  
 [igtrackr Engagement Rate Calculator](https://igtrackr.com/tools/engagement-calculator): Calculate public Instagram accounts' engagement rates.  
+[Autoposting](https://autoposting.ai): Schedule posts to X, LinkedIn, Instagram, Threads, YouTube, 3-day trial  
 
 ### 💻 Development:  
 [D3](https://d3js.org/): A JavaScript library for data-driven documents  
