@@ -285,7 +285,8 @@ A list of free startup deals, trials and tools
 [App Store Localizer](https://asolocalization.com/): Localize App Store screenshots and listing metadata.  
 [Email Validation LLC](https://email-validation.org/email-checker/): Check emails in-browser, free, without an account.  
 [SpokesX Free Video Tools](https://www.spokesx.com/tools): Check 9:16 safe zones and time video scripts free in-browser.  
-[igtrackr Engagement Rate Calculator](https://igtrackr.com/tools/engagement-calculator): Calculate public Instagram accounts' engagement rates.  
+[igtrackr Engagement Rate Calculator](https://igtrackr.com/tools/engagement-calculator): Calculate public Instagram accounts' engagement rates.
+[SpinWheelSocial Giveaway Wheel](https://spinwheelsocial.com/giveaway-wheel): Free browser-based giveaway and random winner wheel with Web Crypto fairness, OBS overlay mode, and zero signup.  
 
 ### 💻 Development:  
 [D3](https://d3js.org/): A JavaScript library for data-driven documents  
