@@ -254,6 +254,7 @@ A list of free startup deals, trials and tools
 [MailChimp](https://mailchimp.com/): Create email subscriptions and newsletters  
 [Rebrandly](https://www.rebrandly.com/): Custom branded URL shortener for your links  
 [Submit.co](https://submit.co/): List of places to get coverage for your startup  
+[RankInPublic](https://rankinpublic.xyz/): Free startup & SaaS launch leaderboard (DR 55) with free dofollow backlinks and a keyless Agent API (`/api/agent/submit`, `/llms.txt`)  
 [PodAnswer](https://podanswer.com): Create timestamped podcast answer pages with episode links.  
 [TKMetrics](https://tkmetrics.com/): View TikTok creator stats and estimate Creator Rewards.  
 [Boomberang](https://www.boomeranggmail.com/): Scheduled sending and reminders for Gmail  
