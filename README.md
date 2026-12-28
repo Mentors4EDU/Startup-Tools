@@ -73,6 +73,7 @@ A list of free startup deals, trials and tools
 [Logo Generator](https://www.squarespace.com/logo/): Simple and easy logo generator by Squarespace  
 [1001 Free Fonts](https://www.1001freefonts.com/): A simple, categorized digital fonts directory  
 [Signature Maker](https://signature-maker.net/): "Hand-drawn" digital signature maker/generator  
+[Bunny Cleaner HEIC to JPG](https://bunnycleaner.com/heic-to-jpg/): Convert iPhone photos locally to JPEG for web and design work.  
 [Onlineconvertfree](https://onlineconvertfree.com/): A simple and easy to use file converter  
 [Awesome Screenshot](http://www.awesomescreenshot.com/): Screensharing extension w/ video + screenshot  
 [DaVinci Resolve 16](https://www.blackmagicdesign.com/products/davinciresolve/): Professional video effects editor w/ audio post  
@@ -195,6 +196,7 @@ A list of free startup deals, trials and tools
 [Neos Chronos](https://neoschronos.com/download/lean-canvas/docx/): Lean startup canvas template in Word  
 [F6S Pipeline CRM](https://www.f6s.com/online/pipeline-crm): Dealflow CRM for startups and VC firms  
 [StartupResources](https://startupresources.io/): Weekly curated email and list of startup tools  
+[Bunny Sign PDF](https://sign.bunnypdf.com/sign-pdf/): Add a handwritten signature and text to a PDF in the browser without uploading the document.  
 [Genaya Free Tools](https://www.genaya.com/tools): Free invoice, estimate, and pricing calculator tools.  
 [DDScore Sample Report](https://www.ddscore.ai/example-report/): Free due diligence example with source documents and questions.  
 [Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/): 40 free US trade calculators for pricing, tax, profit, and invoices.  
