@@ -229,6 +229,7 @@ A list of free startup deals, trials and tools
 [Gumroad](https://gumroad.com/): Boost sells w/ an economy for creators  
 [Moosend](https://moosend.com/blog/free-email-marketing-services/): List of 10 free email marketing services  
 [Portent](https://www.portent.com/tools/title-maker): Content idea generator for SEO titles  
+[Staila AI Visibility Checker](https://staila.app/ai-visibility-checker?utm_source=github-startup-tools&utm_medium=github&utm_campaign=staila): Free check of whether ChatGPT, Gemini and Claude name your brand  
 [Shopify](https://www.shopify.com/): Build a premium e-commerce store w/ this CMS  
 [Wordoid](https://wordoid.com/): Catchy word and unique name generator  
 [BetaList](https://betalist.com/): Get beta subscribers for your early brand  
