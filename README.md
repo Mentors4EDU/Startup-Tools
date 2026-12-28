@@ -380,6 +380,7 @@ A list of free startup deals, trials and tools
 [Google for Startups](https://startup.google.com/): Get startup support and mentorship from Google  
 [IAP Screenshot Check](https://iapscreenshot.com/): Check in-app purchase screenshot size, format, and transparency.  
 [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp): Hosted MCP servers and APIs for cards, eSIMs, and gift cards.  
+[Upwatchly](https://upwatchly.com/): Monitor 20 sites or APIs every 5 minutes for free and publish one status page.  
 [Bemobi Publisher Portal](https://publishers.apps.bemobi.com/): Publish your mobile apps on Bemobi/Opera Mobile  
 [Markdown Quick Reference](https://wordpress.com/support/markdown-quick-reference/): A quick reference guide on Markdown from WordPress
 
