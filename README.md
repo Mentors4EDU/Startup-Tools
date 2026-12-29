@@ -83,6 +83,7 @@ A list of free startup deals, trials and tools
 [Heroku](https://signup.heroku.com/): An app hosting and deployment platform  
 [DNSimple](https://www.f6s.com/deals/287/1-yr-free-dnsimple-hosted-dns): Deal to get a free year of hosted DNS  
 [Listmonk](https://listmonk.app/): A self-hosted newsletter application  
+[Free Custom Domain Email](https://freecustomdomain.email/): Hosted inboxes for a domain you own. The free beta includes up to 10 mailboxes and 500 MB of shared storage.  
 [Rackspace](https://www.f6s.com/rackspacestartupprogramapplication/apply): Rackspace's cloud hosting startup program  
 [Sandscale](https://sandscale.dev/): Run coding-agent work in remote, high-performance environments.  
 [Oracle for Startups](https://www.oracle.com/startup/): Oracle's program for startups including discounts  
