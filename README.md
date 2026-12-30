@@ -200,6 +200,8 @@ A list of free startup deals, trials and tools
 [Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/): 40 free US trade calculators for pricing, tax, profit, and invoices.  
 [Creditable Startup Credit Checker](https://creditable.vc/startup-credit-checker): Compare startup credit requirements and get an application checklist.  
 [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/): Estimate UK bridging-loan costs, net proceeds, and repayments.  
+[Amazon EU/UK VAT & FBA Reconciler](https://amazon-vat.metamirror.club/): Local-first Chrome extension and 51 free FY2026 CLI audit tools for EU/UK VAT, OSS, and Pan-EU FBA Art. 17 reconciliation.  
+[Coupang Rocket Growth VAT & Settlement Reconciler](https://coupang.metamirror.club/coupang-receipt-expense-guide.html): Local-first Chrome extension and 51 free CLI audit tools for Korea Coupang Rocket Growth gross-up and VAT reconciliation.  
 
 ### 📢 Marketing:  
 [Kit](https://kit.co): Create a kit "Share products" for creators  
