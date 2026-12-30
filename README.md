@@ -186,6 +186,7 @@ A list of free startup deals, trials and tools
 [Lifesize](https://www.lifesize.com/): Meeting room video conferencing system  
 [Invoicely](http://invoiceto.me/): Online invoicing system for small businesses  
 [Slimvoice](https://slimvoice.co/): Lightweight and simple invoicing app  
+[InvoiceVan Contractor Estimate Template](https://invoicevan.com/contractor-estimate-template): Itemize labor and materials, set deposit terms and spell out change orders on a job quote. Two jobs free.  
 [Novastart](https://novastart.com/pricing/): Infinite canvas workspace for apps, with a limited free personal plan  
 [Canvanizer](https://canvanizer.com/new/lean-canvas): Lean startup business model canvas  
 [IdeaHunter](https://ideahunter.today): AI research for demand-backed app and micro-SaaS ideas  
