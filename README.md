@@ -140,6 +140,7 @@ A list of free startup deals, trials and tools
 [OpenLearn](https://www.open.edu/openlearn/free-courses): Free online courses by the Open University  
 [Slidenerd](https://www.youtube.com/slidenerd/videos): Coding tutorials and lessons on YouTube  
 [W3Schools](https://www.w3schools.com/): Basic programming exercises including HTML  
+[JLPT Read](https://jlptread.com/jlpt-reading): Free no-login Japanese graded reading (N5–N1), furigana converter, KanjiVG stroke order, and printable PDF worksheets  
 [Codecademy](https://www.codecademy.com/): Gamified learn to code courses and tutorials  
 [Trevor Fox](https://trevorfox.com): Blog based off of data and analytics tools  
 [AsapSCIENCE](https://www.youtube.com/channel/UCC552Sd-3nyi_tk2BudLUzA): Quick entertaining science videos  
